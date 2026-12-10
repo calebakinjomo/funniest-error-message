@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "ERR_SESSION_EXPIRED: you opened the fridge, forgot why, "
-    "and are now just standing here cooling the kitchen."
+    "and are now just standing here letting all the cold out."
 )
 
 
