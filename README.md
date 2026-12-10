@@ -8,9 +8,9 @@ An entry for the [Funniest Error Message for Real Life Wins](https://make.fun/bo
 
 ## The entry
 
-> ERR_SESSION_EXPIRED: you opened the fridge, forgot why, and are now just standing here cooling the kitchen.
+> ERR_SESSION_EXPIRED: you opened the fridge, forgot why, and are now just standing here letting all the cold out.
 
-One sentence, 16 words, 107 characters. You walk into the kitchen with a mission, your brain logs you out at the door, and the fridge gets a free cool-down on your tab.
+One sentence, 18 words, 112 characters. You walk into the kitchen with a mission, your brain logs you out at the door, and now you're the one letting all the cold out.
 
 ## Run it
 
